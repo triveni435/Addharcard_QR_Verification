@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pytesseract
+pillow
+pyzbar
+python-multipart
+opencv-python
+numpy
+pydantic
+cryptography
